@@ -90,3 +90,46 @@ document.querySelector('#share').addEventListener('click', async () => {
 });
 addStars(document.querySelector('.stars'), 14);
 addStars(document.querySelector('.pop-stars'), 25, true);
+// Add twinkling stars around the tarot card.
+function addResultSparkles() {
+  const artwork = document.querySelector('.fortune-art');
+
+  if (!artwork || artwork.querySelector('.result-sparkles')) {
+    return;
+  }
+
+  const container = document.createElement('div');
+  container.className = 'result-sparkles';
+  container.setAttribute('aria-hidden', 'true');
+
+  const stars = [
+    { x: 8, y: 15, size: 16 },
+    { x: 28, y: 8, size: 11 },
+    { x: 72, y: 12, size: 14 },
+    { x: 91, y: 38, size: 18 },
+    { x: 16, y: 49, size: 13 },
+    { x: 77, y: 57, size: 12 },
+    { x: 33, y: 87, size: 15 },
+    { x: 68, y: 91, size: 17 }
+  ];
+
+  stars.forEach((position, index) => {
+    const star = document.createElement('span');
+    star.className = 'result-sparkle';
+    star.textContent = index % 2 === 0 ? '✦' : '✧';
+    star.style.left = position.x + '%';
+    star.style.top = position.y + '%';
+    star.style.fontSize = position.size + 'px';
+    star.style.animationDelay = '-' + index * 0.4 + 's';
+
+    if (index % 3 === 0) {
+      star.style.color = '#ff6900';
+    }
+
+    container.append(star);
+  });
+
+  artwork.append(container);
+}
+
+addResultSparkles();

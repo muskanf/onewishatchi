@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Pirata+One&family=Source+Sans+3:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap');
+:root{color-scheme:light;--navy:#2b446e;--ink:#00245b;--cream:#f8eddc;--orange:#ff6900;--gold:#ffa622;--purple:#b09aff}
+*{box-sizing:border-box}
+body{margin:0;background:#19263c;font-family:'Source Sans 3',Arial,sans-serif;color:var(--ink)}
+button,textarea{font:inherit}
+button{cursor:pointer;touch-action:manipulation}
+button:focus-visible,textarea:focus-visible{outline:3px solid #9854ff;outline-offset:5px}
+[hidden]{display:none!important}
+.phone{width:100%;max-width:430px;margin:auto}
+.screen{position:relative;min-height:852px;min-height:max(852px,100svh);overflow:hidden}
+.wish-screen{background:var(--navy);color:#fff;padding:0 35px 110px}
+.sky{height:158px;position:relative;margin:0 -15px}
+.sun,.purple-sun{clip-path:polygon(50% 0%,54% 29%,65% 2%,62% 32%,79% 8%,69% 37%,91% 20%,75% 43%,100% 35%,78% 49%,100% 52%,77% 56%,96% 69%,73% 62%,86% 85%,66% 68%,72% 96%,58% 72%,54% 100%,49% 74%,36% 99%,40% 72%,20% 92%,32% 65%,8% 79%,26% 58%,0% 62%,24% 51%,0% 44%,26% 44%,4% 27%,31% 38%,14% 12%,39% 32%,31% 1%,47% 28%);background:var(--orange)}
+.sun{position:absolute;width:115px;height:115px;top:23px;left:50%;transform:translateX(-50%);filter:drop-shadow(3px 0 #b45bff)}
+.star{position:absolute;color:var(--gold);animation:twinkle 2.8s ease-in-out infinite alternate;line-height:1}
+@keyframes twinkle{0%,100%{opacity:.45;transform:scale(.75)}50%{opacity:1;transform:scale(1.13)}}
+h1,h2,p{margin:0}
+.wish-screen h1{height:85px;margin:0 11px}
+.wish-screen h1 svg{width:100%;height:100%;overflow:visible}
+.wish-screen h1 text{fill:#fff;font-family:'Pirata One',Georgia,serif;font-size:43px}
+h2,.seal,.result-screen h1,.pop-screen h2{font-family:'Pirata One',Georgia,serif;font-weight:400}
+.wish-screen>h2{text-align:center;font-size:26px;line-height:1.25;margin:0 -10px}
+.intro{font-size:14px;font-weight:300;line-height:21px;margin-top:34px;margin-bottom:25px}
+label{display:block;font-size:13px;font-weight:700;color:var(--gold);margin-bottom:4px}
+textarea{display:block;width:100%;height:118px;resize:vertical;border:0;border-radius:21px;background:#fff6e6;padding:15px 16px;color:var(--ink);font-size:16px;font-weight:300}
+textarea::placeholder{color:#5e6575;opacity:1}
+#example{font-size:12px;font-weight:300;line-height:18px;margin-top:6px}
+.seal-wrap{position:relative;margin-top:61px;text-align:center}
+.seal{border:0;border-radius:40px;background:var(--orange);color:#000;font-size:21px;padding:13px 30px;min-width:174px}
+.purple-sun{position:absolute;width:64px;height:64px;right:40px;top:-53px;background:#ac4fff;animation:slow-turn 20s linear infinite}
+@keyframes slow-turn{to{transform:rotate(360deg)}}
+.side-effect{text-align:center;font-size:14px;font-style:italic;line-height:18px;margin-top:15px}
+.skyline{position:absolute;bottom:0;left:0;width:100%;height:auto}
+.pop-screen{background:var(--gold);color:#000}
+.pop-stars{position:absolute;inset:0}
+.pop-stars .star{color:#000}
+.magic{position:absolute;top:27%;left:0;width:100%;text-align:center}
+.wand{height:120px;position:relative;font-size:60px;width:150px;margin:auto;transform:translateX(55px)}
+.wand span{display:inline-block;background:#000;width:82px;height:18px;border-radius:20px;transform:rotate(-45deg);position:absolute;left:8px;top:67px}
+.wand{letter-spacing:5px}
+.pop-screen h2{font-size:92px;line-height:1.1}
+.stick{width:43px;height:17px;border-radius:20px;background:#000;position:absolute;left:45px;top:235px;transform:rotate(-45deg);animation:pop-stick .8s ease-in-out infinite alternate}
+@keyframes pop-stick{to{transform:translate(36px,-26px) rotate(-45deg)}}
+.result-screen{background:var(--cream);padding:42px 19px 18px}
+.result-screen h1{text-align:center;font-size:34px;line-height:41px;outline:none}
+.fortune-art{position:relative;height:210px}
+.fortune-art img{position:absolute;top:9px;left:50%;transform:translateX(-50%);width:110px;height:174px;object-fit:contain}
+.shape{position:absolute;display:block}
+.orange{background:var(--orange);width:35px;height:36px;clip-path:polygon(30% 0,70% 0,100% 30%,100% 70%,70% 100%,30% 100%,0 70%,0 30%)}
+.one{left:54px;top:28px}.two{right:32px;top:146px}
+.triangle{right:36px;top:18px;width:40px;height:44px;background:#ac54ff;clip-path:polygon(17% 0,100% 63%,0 100%)}
+.capsule{left:73px;top:139px;width:18px;height:43px;border-radius:20px;background:var(--gold);transform:rotate(33deg)}
+.recommendation{background:var(--purple);border-radius:30px;padding:14px 27px 12px;position:relative;min-height:138px}
+.recommendation h2{font-size:22px;line-height:27px}
+.recommendation p{font-size:16px;line-height:22px}
+.duration{position:absolute;bottom:-9px;right:21px;background:#ac54ff;color:#001542;font-size:12px;font-weight:700;padding:1px 8px}
+.summons{margin-top:31px;background:#ff98c5;border-radius:30px;padding:12px 26px 9px;width:max-content;max-width:100%}
+.summons h2{font-size:15px;line-height:18px}
+.summons p{font-size:16px;line-height:22px;font-weight:300}
+.challenge{margin-top:31px;border-radius:30px;background:var(--gold);padding:14px 20px 18px}
+.challenge h2{font-size:22px;margin-bottom:3px}
+.challenge p{font-size:15px;line-height:20px}
+.actions{display:flex;align-items:center;flex-direction:column;gap:21px;margin-top:56px}
+.outline{position:relative;border:1px solid var(--ink);border-radius:30px;background:transparent;color:var(--navy);padding:7px 15px;font-size:14px;font-weight:700;min-height:36px}
+.arrow{position:absolute;border-radius:50%;background:var(--orange);color:white;width:26px;height:26px;top:4px;line-height:25px;font-size:23px;font-weight:300}
+.left{left:-13px}.right{right:-13px}
+#share-status{font-size:13px;text-align:center;margin-top:10px}
+.demo-note{font-size:11px;text-align:center;margin-top:12px;color:#526079}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+@media(min-width:500px){body{padding:24px 0}.phone{box-shadow:0 15px 65px #0005;border-radius:18px;overflow:hidden}}
+@media(max-width:360px){.wish-screen{padding-left:25px;padding-right:25px}.recommendation{padding-left:20px;padding-right:20px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important}}

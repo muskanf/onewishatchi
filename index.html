@@ -1,44 +1,152 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#2b446e">
-  <title>One Wish at CHI</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="app.js" defer></script>
-</head>
-<body>
-  <main class="phone">
-    <section id="wish-screen" class="screen wish-screen" aria-labelledby="wish-title">
-      <div class="sky" aria-hidden="true"><div class="stars"></div><div class="sun"></div></div>
-      <h1 id="wish-title"><svg viewBox="0 0 330 85" role="img" aria-label="Make a wish"><defs><path id="curve" d="M 25,72 Q 165,-5 305,72"/></defs><text><textPath href="#curve" startOffset="50%" text-anchor="middle">Make a wish</textPath></text></svg></h1>
-      <h2>Find something that answers<br>your curiosity.</h2>
-      <p class="intro">Wish for a research topic to explore, a session to attend, or a collaborator to meet.</p>
-      <form id="wish-form">
-        <label for="wish">YOUR WISH</label>
-        <textarea id="wish" placeholder="Specify here..." maxlength="500" required aria-describedby="example"></textarea>
-        <p id="example">For example: “I want to discover new research methods.”</p>
-        <div class="seal-wrap"><span class="purple-sun" aria-hidden="true"></span><button class="seal" type="submit">Seal my wish</button></div>
-      </form>
-      <p class="side-effect">Side effects may include talking to<br>strangers about your research.</p>
-      <img class="skyline" src="assets/skyline.png" alt="">
-    </section>
-    <section id="pop-screen" class="screen pop-screen" aria-label="Granting your wish" hidden>
-      <div class="pop-stars" aria-hidden="true"></div>
-      <div class="magic" aria-hidden="true"><div class="wand">✦<span></span>✦</div><h2>POP!</h2><div class="stick"></div></div>
-      <p class="sr-only" role="status">Your wish is being granted.</p>
-    </section>
-    <section id="result-screen" class="screen result-screen" aria-labelledby="result-heading" hidden>
-      <h1 id="result-heading" tabindex="-1">Wish Granted.</h1>
-      <div class="fortune-art"><i class="shape orange one"></i><i class="shape triangle"></i><img src="assets/tarot.png" alt="Temperance tarot card: a winged figure pouring water between two cups."><i class="shape capsule"></i><i class="shape orange two"></i></div>
-      <article class="recommendation"><h2 id="session-title"></h2><p id="session-description"></p><span class="duration">◷ 30 min</span></article>
-      <div class="summons"><h2>YOU’VE BEEN SUMMONED TO</h2><p><strong>11:58</strong> AM – <strong>12:10</strong> PM<br>Annex Hall <strong>F204</strong></p></div>
-      <article class="challenge"><h2>A little challenge</h2><p id="challenge-text"></p></article>
-      <div class="actions"><button id="again" class="outline"><span class="arrow left" aria-hidden="true">←</span>Make another wish</button><button id="share" class="outline">Share my fortune<span class="arrow right" aria-hidden="true">→</span></button></div>
-      <p id="share-status" role="status"></p>
-      <p class="demo-note">Prototype · Illustrative recommendations and schedule.</p>
-    </section>
-  </main>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#2b446e" />
+    <title>One Wish at CHI</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+
+  <body>
+    <main class="phone">
+      <section
+        id="wish-screen"
+        class="screen wish-screen"
+        aria-labelledby="wish-title"
+      >
+        <div class="sky" aria-hidden="true">
+          <div class="stars"></div>
+          <div class="sun"></div>
+        </div>
+
+        <h1 id="wish-title">
+          <svg viewBox="0 0 330 85" role="img" aria-label="Make a wish">
+            <defs>
+              <path id="curve" d="M 25,72 Q 165,-5 305,72" />
+            </defs>
+            <text>
+              <textPath
+                href="#curve"
+                startOffset="50%"
+                text-anchor="middle"
+              >
+                Make a wish
+              </textPath>
+            </text>
+          </svg>
+        </h1>
+
+        <h2>
+          Find something that answers
+          <br />
+          your curiosity.
+        </h2>
+
+        <p class="intro">
+          Wish for a research topic to explore, a session to attend, or a
+          collaborator to meet.
+        </p>
+
+        <form id="wish-form">
+          <label for="wish">YOUR WISH</label>
+          <textarea
+            id="wish"
+            placeholder="Specify here..."
+            maxlength="500"
+            required
+            aria-describedby="example"
+          ></textarea>
+          <p id="example">
+            For example: “I want to discover new research methods.”
+          </p>
+
+          <div class="seal-wrap">
+            <span class="purple-sun" aria-hidden="true"></span>
+            <button class="seal" type="submit">Seal my wish</button>
+          </div>
+        </form>
+
+        <p class="side-effect">
+          Side effects may include talking to
+          <br />
+          strangers about your research.
+        </p>
+
+        <img class="skyline" src="assets/skyline.png" alt="" />
+      </section>
+
+      <section
+        id="pop-screen"
+        class="screen pop-screen"
+        aria-label="Granting your wish"
+        hidden
+      >
+        <div class="pop-stars" aria-hidden="true"></div>
+        <div class="magic" aria-hidden="true">
+          <div class="wand">✦<span></span>✦</div>
+          <h2>POP!</h2>
+          <div class="stick"></div>
+        </div>
+        <p class="sr-only" role="status">Your wish is being granted.</p>
+      </section>
+
+      <section
+        id="result-screen"
+        class="screen result-screen"
+        aria-labelledby="result-heading"
+        hidden
+      >
+        <h1 id="result-heading" tabindex="-1">Wish Granted.</h1>
+
+        <div class="fortune-art">
+          <i class="shape orange one"></i>
+          <i class="shape triangle"></i>
+          <img
+            src="assets/tarot.png"
+            alt="Temperance tarot card: a winged figure pouring water between two cups."
+          />
+          <i class="shape capsule"></i>
+          <i class="shape orange two"></i>
+        </div>
+
+        <article class="recommendation">
+          <h2 id="session-title"></h2>
+          <p id="session-description"></p>
+          <span class="duration">◷ 30 min</span>
+        </article>
+
+        <div class="summons">
+          <h2>YOU’VE BEEN SUMMONED TO</h2>
+          <p>
+            <strong>11:58</strong> AM – <strong>12:10</strong> PM
+            <br />
+            Annex Hall <strong>F204</strong>
+          </p>
+        </div>
+
+        <article class="challenge">
+          <h2>A little challenge</h2>
+          <p id="challenge-text"></p>
+        </article>
+
+        <div class="actions">
+          <button id="again" class="outline">
+            <span class="arrow left" aria-hidden="true">←</span>
+            Make another wish
+          </button>
+          <button id="share" class="outline">
+            Share my fortune
+            <span class="arrow right" aria-hidden="true">→</span>
+          </button>
+        </div>
+
+        <p id="share-status" role="status"></p>
+        <p class="demo-note">
+          This is a prototype! Illustrative recommendations and schedule.
+        </p>
+      </section>
+    </main>
+  </body>
 </html>

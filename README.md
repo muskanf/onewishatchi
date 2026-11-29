@@ -1,29 +1,11 @@
 # One Wish at CHI
 
-A mobile-first, static browser prototype based on the supplied Figma design.
+I watched *Obsession* like 7–8 times. You may ask why. Well, I loved the movie and kept telling people to go see it. When they agreed, I kept accompanying them. So here we are.
 
-## Run
+It gave me an idea: what if you could make a wish at CHI? Wish for a research topic to explore, a session to attend, or a collaborator to meet. Get a recommendation and a little challenge to help you step outside your comfort zone and talk to someone.
 
-Open index.html in your browser. Or, from this folder, run:
+I love horror movies, but this app isn’t horror. The goal is to make exploring the conference a little more playful. Also, more researchers need to talk about their favourite movies.
 
-    python -m http.server 8000
+This is a prototype. The recommendations and session details are examples, and wishes are matched using keywords.
 
-Then visit http://localhost:8000. On desktop the app stays phone-width; on phones it fills the screen. The on-screen keyboard is your device's native keyboard.
-
-No install, build step, API key, backend, or account is required. The folder is ready for GitHub Pages when you decide to deploy it.
-
-## Implemented
-
-Real wish input with validation, twinkling stars, moving sunburst, animated wand transition, local keyword matching across four demo recommendations, another wish, native sharing / clipboard / text download.
-
-Keyboard-operable controls, labelled form, focus management, status announcements and reduced-motion support are included.
-
-## Demo limitations
-
-All session recommendations and schedule details are illustrative, not the CHI programme. Keywords select demo content; no AI is used. Edit recommendations in app.js. Schedule markup is in index.html.
-
-Fonts use Google Fonts (Pirata One and Source Sans 3); system fallbacks work offline. These are approximations because original font names/files were not provided. Artwork comes from the supplied skyline and tarot images. Decorative shapes and wand use CSS/text, not original SVG exports. No pop sound was supplied.
-
-Wishes remain in browser memory and are not persisted or transmitted. Loading Google Fonts makes external font requests; self-host fonts before claiming a fully offline or third-party-free build.
-
-The source has not been assigned an open-source licence. Choose a licence and verify artwork rights before public submission.
+Try it out. And go watch *Obsession*.

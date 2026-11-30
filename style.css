@@ -655,3 +655,65 @@ textarea::placeholder {
     opacity: 1;
   }
 }
+
+/* A glowing magic circle emerging from the bottom. */
+.magic-circle {
+  position: absolute;
+  bottom: -130px;
+  left: 50%;
+  width: 280px;
+  height: 280px;
+  border: 1px solid #c18aff;
+  border-radius: 50%;
+  color: #ffc15b;
+  box-shadow:
+    0 0 15px #ad55ff66,
+    inset 0 0 20px #ad55ff44;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.magic-circle::before,
+.magic-circle::after {
+  content: "";
+  position: absolute;
+  border: 1px solid #c18aff;
+}
+
+.magic-circle::before {
+  inset: 13px;
+  border-radius: 50%;
+}
+
+.magic-circle::after {
+  inset: 42px;
+  animation: ritual-turn 35s linear infinite;
+}
+
+.magic-circle span {
+  position: absolute;
+  top: 36px;
+  left: 0;
+  width: 100%;
+  font-size: 52px;
+  line-height: 1;
+  text-align: center;
+  text-shadow: 0 0 18px #ffae4580;
+}
+
+@keyframes ritual-turn {
+  from {
+    transform: rotate(45deg);
+  }
+
+  to {
+    transform: rotate(405deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .magic-circle::after {
+    animation: none;
+    transform: rotate(45deg);
+  }
+}

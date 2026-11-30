@@ -655,8 +655,6 @@ textarea::placeholder {
     opacity: 1;
   }
 }
-
-/* A glowing magic circle emerging from the bottom. */
 .magic-circle {
   position: absolute;
   bottom: -130px;

@@ -9,3 +9,4 @@ I love horror movies, but this app isn’t horror. The goal is to make exploring
 This is a prototype. The recommendations and session details are examples, and wishes are matched using keywords.
 
 Try it out. And go watch *Obsession*.
+ugh the site should be live at: https://muskanf.github.io/onewishatchi/. IF IT DOESN'T WORK ILL BE MAD!!
